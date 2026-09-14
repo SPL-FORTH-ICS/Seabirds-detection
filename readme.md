@@ -95,7 +95,7 @@ In the corresponding output folder, you can find:
 
 - **`detections`**: A folder where some intermediate files of the analysis are saved, in order to skip the first part of the algorithm if the same files are analyzed again with a different probability threshold.
 
-  - In case you have selected to also export wav audio files for each detection segment, a folder `extracted_segments` where all the segments that have been detected and classified as gunshots are saved in .wav format.
+  - In case you have selected to also export wav audio files for each detection segment, a folder `extracted_segments` where all the segments that have been detected and classified as yelkouan or scopoli are saved in .wav format.
 
   - In case you haven’t selected to export separated Raven compatible files for each input recording:
     - `Results.txt`: Detections table compatible with Raven
